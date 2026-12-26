@@ -49,7 +49,7 @@ data class Roel(
 
 **📱 Mobile**
 
-<img src="https://skillicons.dev/icons?i=android,kotlin,java,flutter,swift,react&theme=dark" alt="Mobile" />
+<img src="https://skillicons.dev/icons?i=kotlin,java,flutter,swift,react,dotnet&theme=dark" alt="Mobile" />
 
 **💻 Languages**
 
